@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Vincent Malagueño - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">kabinsky</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Project</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header id="home">
+            <div id="particles-js"></div>
+            
+            <div class="hero-content">
+                <h1>Hi There, I'm <span style="font-weight:700;">Vincent Malagueño</span></h1>
+                <p class="tagline">I specialize in <span class="typing-text"></span></p>
+                <a href="#about" class="cta-button">
+                    About Me <i class="fas fa-arrow-circle-down"></i>
+                </a>
+                <a href="#contact" class="contact-button">
+                    Contact me <i class="fas fa-envelope"></i>
+                </a>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/vincent.malagueno.1" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/mvincee_/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/vincent-malague%C3%B1o-97b8aa337/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/malaguenovincent" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tulaganvincent25@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container">
+                <div class="profile-image">
+                    <img src="img-src/personal.jpg" alt="profile image">
+                </div>
+            </div>
+        </header>
+
+        <section class="section about" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="img-src/profile1.jpg" alt="Vincent Malagueño">
+                </div>
+                <div class="about-text">
+                    <p>Hello! I'm an aspiring software developer with a strong interest in building purposeful and user-friendly digital experiences. I enjoy learning new technologies, improving my coding skills, and creating applications and websites that focus on both function and design. I’m also developing a passion for UI/UX, which helps me bring clarity and creativity into the way I approach problem-solving. I’m eager to grow, contribute, and continue exploring the many possibilities in the world of development.</p>
+                    <p>I’m committed to developing solutions that demonstrate both technical skill and thoughtful design, and I’m excited to bring these strengths into real-world projects as I move forward in my career.</p>
+                <a href="PDP SAMPLE.pdf" target="_blank" rel="noopener noreferrer" class="cv-button">
+    <i class="fas fa-download"></i> Download CV
+</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills" id="skills">
+    <h2>Skills</h2>
+
+    <!-- Container: Frontend & UI -->
+    <div class="skills-wrapper">
+        <div class="skills-card">
+            <h3><span>Frontend & UI</span></h3>
+            <div class="skills-grid">
+                <div class="skill-item"><img src="img-src/Skills/icons8-html-96.png" alt="HTML5"></div>
+                <div class="skill-item"><img src="img-src/Skills/css.png" alt="CSS"></div>
+                <div class="skill-item"><img src="img-src/Skills/javascript.png" alt="JavaScript"></div>
+                <div class="skill-item"><img src="img-src/Skills/bootstrap.png" alt="JavaScript"></div>
+                <div class="skill-item"><img src="img-src/Skills/TailwindCSS.png" alt="JavaScript"></div>
+                <div class="skill-item"><img src="img-src/Skills/ReactJS.png" alt="JavaScript"></div>
+            </div>
+        </div>
+
+        <!-- Container: Backend -->
+        <div class="skills-card">
+            <h3><span>Backend</span></h3>
+            <div class="skills-grid">
+                <div class="skill-item"><img src="img-src/Skills/python.png" alt="Python"></div>
+                <div class="skill-item"><img src="img-src/Skills/PHP.png" alt="PHP"></div>
+                <div class="skill-item"><img src="img-src/Skills/java.png" alt="Java"></div>
+                <div class="skill-item"><img src="img-src/Skills/C++.png" alt="C++"></div>
+            </div>
+        </div>
+
+        <!-- Container: Database -->
+        <div class="skills-card">
+            <h3><span>Database</span></h3>
+            <div class="skills-grid">
+                <div class="skill-item"><img src="img-src/Skills/sql.png" alt="SQL"></div>
+            </div>
+        </div>
+
+        <!-- Container: Creative Design -->
+        <div class="skills-card">
+            <h3><span>UI/UX</span></h3>
+            <div class="skills-grid">
+                <div class="skill-item"><img src="img-src/Skills/figma.png" alt="Figma"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section projects" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <img src="img-src/Project/autodeskmaya.jpg" class="project-image" alt="Project Preview">
+            <h3>3D Room Environment</h3>
+            <p>This Autodesk Maya project showcases a fully modeled and lit 3D interior featuring detailed furniture, food props, and cinematic nighttime lighting. High-quality texturing brings out the photorealistic details of the environment. The final composition demonstrates advanced skills in material creation and atmospheric rendering.</p>
+            <a href="https://vincentmalagueno22.crevado.com/pcs204-basic-graphic-animation" class="project-link" target="_blank">View Project →</a>
+        </div>
+
+        <div class="project-card">
+            <img src="img-src/Project/mis_its.png" class="project-image" alt="Project Preview">
+            <h3>MIS_ITS</h3>
+            <p>A centralized web portal streamlining internal workflows. Features distinct interfaces for HR, Tech, and General Users to submit service requests, with a dedicated Admin dashboard for task oversight and approval. The system ensures accountability and accelerates task resolution by replacing manual tracking methods.</p>
+            <a href="https://github.com/malaguenovincent/mis_its.git" class="project-link" target="_blank">View Project →</a>
+        </div>
+
+        <div class="project-card">
+            <img src="img-src/Project/arduino.jpg" class="project-image" alt="Project Preview">
+            <h3>Smart Irrigation System And Plant Management with SMS</h3>
+            <p>This Capstone Project are IoT-based solution designed to automate agricultural water usage based on real-time sensor data.   The system features SMS integration to provide users with instant status updates and remote monitoring capabilities for efficient plant care.</p>
+            <a href="#" class="project-link">View Project →</a>
+        </div>
+
+    </div>
+</section>
+
+        <section class="section education" id="education">
+        <h2>Education</h2>
+        <div class="education-grid">
+            
+            <!-- College -->
+            <div class="education-card">
+                <div class="logo-container">
+                    <img src="img-src/Education/ollcf.jpg" alt="College Logo">
+
+                </div>
+                <div class="education-content">
+                    <div class="education-level">College Education</div>
+                    <h3>Our Lady of Lourdes College Foundation, Inc,</h3>
+                    <h3>Bachelor's Degree, Computer Science</h3>
+                    <div class="education-year">2022 - 2026</div>
+                    <div class="school-location">Vinzons Avenue, Daet, Philippines</div>
+                </div>
+            </div>
+
+            <!-- High School -->
+            <div class="education-card">
+                <div class="logo-container">
+
+                    <img src="img-src/Education/tnlnhs.jpg" alt="High School Logo">
+
+                </div>
+                <div class="education-content">
+                    <div class="education-level">Secondary Education</div>
+                    <h3>Tulay na Lupa National Highschool</h3>
+                    <div class="education-year">2016 - 2022</div>
+                    <div class="school-location">Tulay na Lupa, Labo Camarines Norte</div>
+                </div>
+            </div>
+
+            <!-- Elementary -->
+            <div class="education-card">
+                <div class="logo-container">
+
+                    <img src="img-src/Education/tnles.png" alt="Elementary Logo">
+
+                </div>
+                <div class="education-content">
+                    <div class="education-level">Elementary Education</div>
+                    <h3>Tulay na Lupa Elementary School</h3>
+                    <div class="education-year">2010 - 2016</div>
+                    <div class="school-location">Tulay na Lupa, Labo Camarines Norte</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+        <section class="section certifications" id="certifications">
+    <h2>Certifications</h2>
+
+    <!-- ALWAYS VISIBLE -->
+    <div class="cert-grid">
+        <div class="cert-card">
+            <div class="cert-image">
+                <img src="img-src/Certicate/python_data_associate.png">
+            </div>
+            <div class="cert-content">
+                <h3>Python Data Associate</h3>
+                <p>datacamp</p>
+                <p class="cert-date">Issued: Novermber 8, 2026</p>
+                <a href="img-src/Certicate/Certificate in Python Data Associate.pdf" target="_blank" class="cert-button">
+                    <i class="fas fa-certificate"></i> View Credential
+                </a>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-image">
+                <img src="img-src/Certicate/Zuitt_Basic Web Development Workshop.png">
+            </div>
+            <div class="cert-content">
+                <h3>Web Development Workshop</h3>
+                <p>zuitt</p>
+                <p class="cert-date">Issued: November 25, 2025</p>
+                <a href="img-src/Certicate/Certificate in Zuitt_Basic Web Development Workshop.pdf" target="_blank" class="cert-button">
+                    <i class="fas fa-certificate"></i> View Credential
+                </a>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-image">
+                <img src="img-src/Certicate/Machine Learning with Ridge and Lasso Regression.png">
+            </div>
+            <div class="cert-content">
+                <h3>Machine Learning</h3>
+                <p>365 DataScience</p>
+                <p class="cert-date">Issued: November 21, 2025</p>
+                <a href="img-src/Certicate/Certificate in Machine Learning with Ridge and Lasso Regression.pdf" target="_blank" class="cert-button">
+                    <i class="fas fa-certificate"></i> View Credential
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HIDDEN SECTION -->
+    <div id="more-certs" class="hidden">
+        <div class="cert-grid">
+
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Introduction to Python.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Introduction to Python</h3>
+                    <p>365 DataScience</p>
+                    <p class="cert-date">Issued: November 21, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Introduction to Python.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Intro to NPL for AI.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Intro to NPL for AI</h3>
+                    <p>365 DataScience</p>
+                    <p class="cert-date">Issued: November 21, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Intro to NPL for AI.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Introduction to AI.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Intro to AI</h3>
+                    <p>365 DataScience</p>
+                    <p class="cert-date">Issued: November 21, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Intro to AI.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Understanding Cloud Computing.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Understanding Cloud Computing</h3>
+                    <p>365 DataScience</p>
+                    <p class="cert-date">Issued: November 21, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Understanding Cloud Computing.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Introduction to Data Architecture.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Introduction to Data Architecture</h3>
+                    <p>365 DataScience</p>
+                    <p class="cert-date">Issued: November 21, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Introduction to Data Architecture.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Intro to ChatGPT and Generative AI.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Intro to ChatGPT and Generative AI</h3>
+                    <p>365 DataScience</p>
+                    <p class="cert-date">Issued: November 21, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Intro to ChatGPT and Generative AI.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Git and Github.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Understanding Git and Github</h3>
+                    <p>365 DataScience</p>
+                    <p class="cert-date">Issued: November 21, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Git and Github.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Cyber_Threat_Management.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Cyber Threat Management</h3>
+                    <p>cisco Networking Academy</p>
+                    <p class="cert-date">Issued: November 8, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Cyber_Threat_Management.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Hour of Code_Introduction to A.I.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Hour of Code Intro to A.I</h3>
+                    <p>Hour of Code</p>
+                    <p class="cert-date">Issued: November 20, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in The Hour of Code.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Awareness-Raising Campaign on AI through Hour of Code.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Awareness-Raising Campaign on AI through Hour of Code</h3>
+                    <p>Hour of Code</p>
+                    <p class="cert-date">Issued: November 7, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Awareness-Raising Campaign on AI through Hour of Code.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Intro to Nextjs_Building React Apps the Modern Way.jpg">
+                </div>
+                <div class="cert-content">
+                    <h3>Intro to Nextjs_Building React Apps the Modern Way</h3>
+                    <p>Codenames</p>
+                    <p class="cert-date">Issued: November 16, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Awareness-Raising Campaign on AI through Hour of Code.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Software for Qualitative Data Analysis.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Software for Qualitative Data Analysis</h3>
+                    <p>Philippine Normal University</p>
+                    <p class="cert-date">Issued: November 8, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Software for Qualitative Data Analysis.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Design Thinking for Developers_Quickstart to UX Foundation and Figma.jpg">
+                </div>
+                <div class="cert-content">
+                    <h3>Design Thinking for Developers_Quickstart to UX Foundation and Figma</h3>
+                    <p>Codenames</p>
+                    <p class="cert-date">Issued: November 22, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Design Thinking for Developers_Quickstart to UX Foundation and Figma.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/How to Balance Interactions between 2D Characters and Environment Art.png">
+                </div>
+                <div class="cert-content">
+                    <h3>How to Balance Interactions between 2D Characters and Environment Art</h3>
+                    <p>The Skyrocket Collective</p>
+                    <p class="cert-date">Issued: November 22, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in How to Balance Interactions between 2D Characters and Environment Art.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Project Own it- A Beginners Guide to Intellectual Property for IT Students.png">
+                </div>
+                <div class="cert-content">
+                    <h3>A Beginners Guide to Intellectual Property for IT Students</h3>
+                    <p>Mindoro State University</p>
+                    <p class="cert-date">Issued: November 8, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Project Own it- A Beginners Guide to Intellectual Property for IT Students.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/The Hour of Code.jpg">
+                </div>
+                <div class="cert-content">
+                    <h3>The Hour of Code</h3>
+                    <p>The Hour of Code</p>
+                    <p class="cert-date">Issued: November 8, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in The Hour of Code.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Generative AI for Building Awareness and Innovation.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Generative AI for Building Awareness and Innovation</h3>
+                    <p>GC BitBarkada</p>
+                    <p class="cert-date">Issued: November 8, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Project Gab-AI_ A Generative AI for Building Awareness and Innovation.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Generative AI for Building Awareness and Innovation.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Generative AI for Building Awareness and Innovation</h3>
+                    <p>Project GAB-AI</p>
+                    <p class="cert-date">Issued: November 8, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Project Gab-AI_ A Generative AI for Building Awareness and Innovation.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Sink or Swim in Health Education Research, and Care in the age of Generational A.I Confirmation.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Sink or Swim in Health Education Research, and Care in the age of Generational A.I Confirmation</h3>
+                    <p>UP Manila</p>
+                    <p class="cert-date">Issued: November 7, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Sink or Swim in Health Education Research, and Care in the age of Generational A.I Confirmation.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-image">
+                    <img src="img-src/Certicate/seemore_cert_/img/Integrating Intelligence- Embedded System in Robotic Design.png">
+                </div>
+                <div class="cert-content">
+                    <h3>Integrating Intelligence- Embedded System in Robotic Design</h3>
+                    <p>GC BitBarkada</p>
+                    <p class="cert-date">November 8, 2025</p>
+                    <a href="img-src/Certicate/seemore_cert_/Certificate in Integrating Intelligence- Embedded System in Robotic Design.pdf" class="cert-button">
+                        <i class="fas fa-certificate"></i> View Credential
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button id="seeMoreBtn" class="see-more-btn">See more...</button>
+</section>
+
+
+        <section class="contact-section" id ="contact">
+    <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-left">
+            <h2>Get in touch</h2>
+
+            <div class="info-block">
+                <p class="label">Email:</p>
+                <p><a href="mailto:tulaganvincent25@gmail.com">tulaganvincent25@gmail.com</a></p>
+            </div>
+
+            <div class="info-block">
+                <p class="label">Phone:</p>
+                <p>+63 951-926-2721</p>
+            </div>
+
+            <div class="info-block">
+                <p class="label">Address:</p>
+                <p>
+                    P-3 Lugui<br>
+                    Labo, Camarines Norte<br>
+                    Philippines
+                </p>
+            </div>
+
+            <div class="socials">
+                <p class="label">Follow me</p>
+                <div class="icons">
+                    <a href="https://www.facebook.com/vincent.malagueno.1"><i class="fab fa-facebook"></i></a>
+                    <a href="https://github.com/malaguenovincent"><i class="fab fa-github"></i></a>
+                    <a href="https://www.youtube.com/@VincentMalague%C3%B1o"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/mvincee_/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/vincent-malague%C3%B1o-97b8aa337/"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE / FORM -->
+        <div class="contact-right">
+            <form action="https://formspree.io/f/xzzqnepv" method="POST">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Your Name:</label>
+                        <input type="text" name="name" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email address:</label>
+                        <input type="email" name="email" placeholder="Your email address" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea name="message" placeholder="Write something..." required></textarea>
+                </div>
+
+                <button type="submit" class="send-btn">Send Message</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+
+        <footer>
+            <p>&copy; 2024 Vincent Malagueño. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+
+        const typingText = document.querySelector('.typing-text');
+        const words = ['Modern Web Design', 'Interactive Web Development', 'Intuitive UI/UX', 'Digital Arts'];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+            const currentWord = words[wordIndex];
+            
+            if (isDeleting) {
+                typingText.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingText.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === currentWord.length) {
+                setTimeout(() => isDeleting = true, 2000);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+            }
+
+            const typingSpeed = isDeleting ? 50 : 100;
+            setTimeout(type, typingSpeed);
+        }
+
+        setTimeout(type, 1000);
+
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 80, density: { enable: true, value_area: 800 } },
+                color: { value: '#1a3a5c' },
+                shape: { type: 'circle' },
+                opacity: { value: 0.5, random: false },
+                size: { value: 3, random: true },
+                line_linked: {
+                    enable: true,
+                    distance: 150,
+                    color: '#1a3a5c',
+                    opacity: 0.4,
+                    width: 1
+                },
+                move: {
+                    enable: true,
+                    speed: 2,
+                    direction: 'none',
+                    random: false,
+                    straight: false,
+                    out_mode: 'out',
+                    bounce: false
+                }
+            },
+            interactivity: {
+                detect_on: 'canvas',
+                events: {
+                    onhover: { enable: true, mode: 'repulse' },
+                    onclick: { enable: true, mode: 'push' },
+                    resize: true
+                }
+            },
+            retina_detect: true
+        });
+
+        // ScrollReveal Animations
+        ScrollReveal().reveal('.hero-content', {
+            origin: 'left',
+            distance: '80px',
+            duration: 1000,
+            delay: 200,
+            easing: 'ease-in-out',
+            reset: true
+        });
+
+        ScrollReveal().reveal('.hero-image-container', {
+            origin: 'right',
+            distance: '80px',
+            duration: 1000,
+            delay: 400,
+            easing: 'ease-in-out',
+            reset: true
+        });
+
+        ScrollReveal().reveal('.section', {
+            origin: 'bottom',
+            distance: '60px',
+            duration: 800,
+            delay: 200,
+            interval: 200,
+            easing: 'ease-in-out',
+            reset: true
+        });
+
+        ScrollReveal().reveal('.skill-item', {
+            origin: 'bottom',
+            distance: '40px',
+            duration: 600,
+            delay: 100,
+            interval: 150,
+            easing: 'ease-in-out',
+            reset: true
+        });
+
+        ScrollReveal().reveal('.project-card', {
+            origin: 'bottom',
+            distance: '50px',
+            duration: 700,
+            delay: 200,
+            interval: 200,
+            easing: 'ease-in-out',
+            scale: 0.9,
+            reset: true
+        });
+
+        ScrollReveal().reveal('.cert-card', {
+            origin: 'left',
+            distance: '50px',
+            duration: 700,
+            delay: 150,
+            interval: 150,
+            easing: 'ease-in-out',
+            reset: true
+        });
+
+        ScrollReveal().reveal('.education-item', {
+            origin: 'right',
+            distance: '50px',
+            duration: 700,
+            delay: 200,
+            interval: 200,
+            easing: 'ease-in-out',
+            reset: true
+        });
+ 
+        let lastScrollTop = 0;
+        const nav = document.querySelector('nav');
+        const navHeight = nav.offsetHeight;
+
+        // Hide/show nav on scroll
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > navHeight) {
+                // Scrolling down & past nav height
+                nav.classList.add('nav-hidden');
+            } else {
+                // Scrolling up
+                nav.classList.remove('nav-hidden');
+            }
+            
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+
+        // Show nav when mouse is near the top of the page
+        document.addEventListener('mousemove', function(e) {
+            if (e.clientY < 100) {
+                // Mouse is within 100px of the top
+                nav.classList.remove('nav-hidden');
+            }
+        });
+
+        // Alternative: Show nav when hovering directly over the nav area
+        nav.addEventListener('mouseenter', function() {
+            nav.classList.remove('nav-hidden');
+        });
+
+                const aboutSection = document.querySelector('.about');
+        const aboutObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Section is in view
+                    aboutSection.classList.remove('shrink');
+                } else if (entry.boundingClientRect.top < 0) {
+                    // Section has been scrolled past
+                    aboutSection.classList.add('shrink');
+                }
+            });
+        }, {
+            threshold: [0, 0.1],
+            rootMargin: '-80px 0px 0px 0px'
+        });
+
+        aboutObserver.observe(aboutSection);
+
+        // Remove shrink when hovering
+        aboutSection.addEventListener('mouseenter', function() {
+            this.classList.remove('shrink');
+        });
+
+        aboutSection.addEventListener('mouseleave', function() {
+            const rect = this.getBoundingClientRect();
+            if (rect.top < 0) {
+                this.classList.add('shrink');
+            }
+        });
+        document.addEventListener("DOMContentLoaded", function () {
+    const btn = document.getElementById("seeMoreBtn");
+    const more = document.getElementById("more-certs");
+
+    btn.addEventListener("click", function () {
+        more.classList.toggle("show");
+    btn.textContent = more.classList.contains("show") 
+        ? "See less..." 
+        : "See more...";
+    });
+});
+    </script>
+</body>
+</html>
